@@ -1,0 +1,6 @@
+{
+  "name": "台美股即時持倉看板",
+  "description": "連線台股與美股即時報價及美元台幣匯率，統計總市值、今日與累積損益、持股占比環形圖與完整持倉管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
